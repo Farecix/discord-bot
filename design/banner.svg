@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="50%" r="85%">
+      <stop offset="0" stop-color="#16344f"/>
+      <stop offset="0.5" stop-color="#0a1726"/>
+      <stop offset="1" stop-color="#03070d"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe7a6"/>
+      <stop offset="0.5" stop-color="#d4a94a"/>
+      <stop offset="1" stop-color="#8a6420"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4a94a" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#d4a94a"/>
+      <stop offset="0.8" stop-color="#d4a94a"/>
+      <stop offset="1" stop-color="#d4a94a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3fe0d0" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#3fe0d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fe0d0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3fe0d0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#3fe0d0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg)"/>
+
+  <!-- arcane rings behind emblem -->
+  <g transform="translate(250 270)" fill="none" stroke="#3fe0d0">
+    <circle r="230" stroke-opacity="0.08" stroke-width="2"/>
+    <circle r="196" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="4 10"/>
+    <circle r="160" stroke-opacity="0.1" stroke-width="30"/>
+  </g>
+  <circle cx="250" cy="270" r="210" fill="url(#glow)"/>
+  <rect x="0" y="250" width="960" height="40" fill="url(#beam)"/>
+
+  <!-- emblem (same crest as the icon, scaled) -->
+  <g transform="translate(250 270) scale(0.82) translate(-256 -256)">
+    <polygon points="256,30 452,143 452,369 256,482 60,369 60,143" fill="#07111c" fill-opacity="0.6" stroke="url(#gold)" stroke-width="12"/>
+    <polygon points="256,58 428,157 428,355 256,454 84,355 84,157" fill="none" stroke="#d4a94a" stroke-opacity="0.45" stroke-width="2"/>
+    <g fill="url(#gold)">
+      <polygon points="256,14 270,34 256,48 242,34"/>
+      <polygon points="256,464 270,478 256,498 242,478"/>
+      <polygon points="44,143 64,131 64,155"/><polygon points="468,143 448,131 448,155"/>
+      <polygon points="44,369 64,357 64,381"/><polygon points="468,369 448,357 448,381"/>
+    </g>
+    <path d="M168 120 L226 192 L286 192 L344 120 L364 252 Q364 348 256 386 Q148 348 148 252 Z"
+          fill="#132a40" stroke="url(#gold)" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M182 152 L214 192 L194 200 Z" fill="#d4a94a" opacity="0.7"/>
+    <path d="M330 152 L298 192 L318 200 Z" fill="#d4a94a" opacity="0.7"/>
+    <path d="M226 192 L256 236 L286 192" fill="none" stroke="#d4a94a" stroke-width="3" stroke-opacity="0.8"/>
+    <path d="M160 268 L214 300 M352 268 L298 300" stroke="#d4a94a" stroke-width="3" stroke-opacity="0.55"/>
+    <polygon points="256,204 270,226 256,250 242,226" fill="#5ff0e0" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M184 270 Q216 240 248 270 Q216 290 184 270 Z" fill="#5ff0e0"/>
+    <path d="M264 270 Q296 240 328 270 Q296 290 264 270 Z" fill="#5ff0e0"/>
+    <ellipse cx="216" cy="268" rx="4.5" ry="15" fill="#06121c"/>
+    <ellipse cx="296" cy="268" rx="4.5" ry="15" fill="#06121c"/>
+    <path d="M245 312 L267 312 L256 325 Z" fill="url(#gold)"/>
+    <path d="M256 325 Q246 340 232 336 M256 325 Q266 340 280 336" fill="none" stroke="#d4a94a" stroke-width="3" stroke-linecap="round"/>
+    <g stroke="#fbe7a6" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round">
+      <path d="M200 318 L132 306 M200 330 L134 336 M312 318 L380 306 M312 330 L378 336"/>
+    </g>
+  </g>
+
+  <!-- title -->
+  <g font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" text-anchor="middle">
+    <text x="700" y="250" font-size="66" font-weight="700" letter-spacing="8" fill="url(#gold)">PUSSYCAT</text>
+    <rect x="520" y="276" width="360" height="2" fill="url(#goldH)"/>
+    <polygon points="700,268 710,277 700,286 690,277" fill="#5ff0e0" stroke="#d4a94a" stroke-width="1.5"/>
+    <text x="700" y="322" font-size="22" letter-spacing="7" fill="#e9dfc4">CHEATS · SPOOFERS</text>
+    <text x="700" y="358" font-size="16" letter-spacing="5" fill="#7ff5e8" fill-opacity="0.85">PRIVATE TICKET SUPPORT</text>
+  </g>
+
+  <!-- ornate frame corners -->
+  <g fill="none" stroke="url(#gold)" stroke-width="3">
+    <path d="M24 90 L24 24 L90 24"/><path d="M36 70 L36 36 L70 36" stroke-width="1.5"/>
+    <path d="M936 90 L936 24 L870 24"/><path d="M924 70 L924 36 L890 36" stroke-width="1.5"/>
+    <path d="M24 450 L24 516 L90 516"/><path d="M36 470 L36 504 L70 504" stroke-width="1.5"/>
+    <path d="M936 450 L936 516 L870 516"/><path d="M924 470 L924 504 L890 504" stroke-width="1.5"/>
+  </g>
+  <rect x="120" y="22" width="720" height="1.5" fill="url(#goldH)" opacity="0.6"/>
+  <rect x="120" y="516" width="720" height="1.5" fill="url(#goldH)" opacity="0.6"/>
+
+  <!-- arcane sparks -->
+  <g fill="#7ff5e8">
+    <circle cx="470" cy="120" r="2.5"/><circle cx="880" cy="160" r="2"/><circle cx="560" cy="430" r="3"/>
+    <circle cx="820" cy="440" r="2"/><circle cx="60" cy="300" r="2"/><circle cx="430" cy="470" r="2"/>
+    <circle cx="760" cy="96" r="1.8"/><circle cx="620" cy="140" r="1.5"/>
+  </g>
+</svg>

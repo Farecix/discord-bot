@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#143049"/>
+      <stop offset="0.55" stop-color="#0a1726"/>
+      <stop offset="1" stop-color="#04080f"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe7a6"/>
+      <stop offset="0.45" stop-color="#d4a94a"/>
+      <stop offset="1" stop-color="#8a6420"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3a55"/>
+      <stop offset="1" stop-color="#0b1826"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3fe0d0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3fe0d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="eye" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b6fff6"/>
+      <stop offset="1" stop-color="#22c3b4"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="270" r="190" fill="url(#glow)"/>
+
+  <!-- hex crest -->
+  <polygon points="256,30 452,143 452,369 256,482 60,369 60,143" fill="none" stroke="url(#gold)" stroke-width="12"/>
+  <polygon points="256,58 428,157 428,355 256,454 84,355 84,157" fill="none" stroke="#d4a94a" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- crest notches -->
+  <g fill="url(#gold)">
+    <polygon points="256,14 270,34 256,48 242,34"/>
+    <polygon points="256,464 270,478 256,498 242,478"/>
+    <polygon points="44,143 64,131 64,155"/>
+    <polygon points="468,143 448,131 448,155"/>
+    <polygon points="44,369 64,357 64,381"/>
+    <polygon points="468,369 448,357 448,381"/>
+  </g>
+
+  <!-- cat head -->
+  <g>
+    <path d="M168 120 L226 192 L286 192 L344 120 L364 252 Q364 348 256 386 Q148 348 148 252 Z"
+          fill="#3fe0d0" opacity="0.35" filter="url(#soft)"/>
+    <path d="M168 120 L226 192 L286 192 L344 120 L364 252 Q364 348 256 386 Q148 348 148 252 Z"
+          fill="url(#head)" stroke="url(#gold)" stroke-width="8" stroke-linejoin="round"/>
+    <!-- inner ears -->
+    <path d="M182 152 L214 192 L194 200 Z" fill="#d4a94a" opacity="0.7"/>
+    <path d="M330 152 L298 192 L318 200 Z" fill="#d4a94a" opacity="0.7"/>
+    <!-- armor facets -->
+    <path d="M226 192 L256 236 L286 192" fill="none" stroke="#d4a94a" stroke-width="3" stroke-opacity="0.8"/>
+    <path d="M160 268 L214 300 M352 268 L298 300" stroke="#d4a94a" stroke-width="3" stroke-opacity="0.55"/>
+    <!-- forehead gem -->
+    <polygon points="256,204 270,226 256,250 242,226" fill="url(#eye)" stroke="url(#gold)" stroke-width="3"/>
+    <!-- eyes -->
+    <path d="M184 270 Q216 240 248 270 Q216 290 184 270 Z" fill="url(#eye)"/>
+    <path d="M264 270 Q296 240 328 270 Q296 290 264 270 Z" fill="url(#eye)"/>
+    <ellipse cx="216" cy="268" rx="4.5" ry="15" fill="#06121c"/>
+    <ellipse cx="296" cy="268" rx="4.5" ry="15" fill="#06121c"/>
+    <path d="M184 270 Q216 240 248 270 M264 270 Q296 240 328 270" fill="none" stroke="#fbe7a6" stroke-width="2.5"/>
+    <!-- nose + mouth -->
+    <path d="M245 312 L267 312 L256 325 Z" fill="url(#gold)"/>
+    <path d="M256 325 Q246 340 232 336 M256 325 Q266 340 280 336" fill="none" stroke="#d4a94a" stroke-width="3" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <g stroke="#fbe7a6" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round">
+      <path d="M200 318 L132 306 M200 330 L134 336"/>
+      <path d="M312 318 L380 306 M312 330 L378 336"/>
+    </g>
+  </g>
+
+  <!-- arcane sparks -->
+  <g fill="#7ff5e8">
+    <circle cx="118" cy="214" r="3"/><circle cx="398" cy="196" r="2.5"/><circle cx="380" cy="404" r="3"/>
+    <circle cx="134" cy="398" r="2"/><circle cx="256" cy="98" r="2.5"/><circle cx="420" cy="286" r="2"/>
+  </g>
+</svg>

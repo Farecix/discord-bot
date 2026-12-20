@@ -1,0 +1,11 @@
+.env
+.venv/
+data.json
+data.json.tmp
+data.broken-*.json
+bot.lock
+bot.pid
+logs/
+__pycache__/
+
+.netlify/

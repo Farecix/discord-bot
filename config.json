@@ -1,0 +1,297 @@
+{
+  "_readme": "All texts, names and prices live here. Fields containing TODO must be filled before setup will run. After editing, run /setup refresh_messages:True in Discord (or restart with --setup --refresh). Placeholders like {product}, {ch_pricing}, {role_customer} are filled in by the bot.",
+  "language": "en",
+
+  "product": {
+    "name": "Pussycat",
+    "tagline": "Cheats and spoofers with private, one-on-one ticket support.",
+    "color": "#FF4FA3",
+    "logo_url": "",
+    "website_url": "https://pussycat-store.netlify.app",
+    "purchase_url": ""
+  },
+
+  "store": {
+    "products": [
+      {
+        "key": "cheats",
+        "name": "Pussycat Cheats",
+        "description": "",
+        "channel": { "name": "🎮・cheats", "topic": "Cheat packages and prices.", "aliases": ["cheats"] },
+        "packages": [
+          { "name": "Weekly",  "price": "$75",  "details": "7 days of access. All features and full support." },
+          { "name": "Monthly", "price": "$180", "details": "30 days of access. All features and full support." }
+        ]
+      },
+      {
+        "key": "spoofers",
+        "name": "Pussycat Spoofer",
+        "description": "",
+        "channel": { "name": "💻・spoofers", "topic": "Spoofer packages and prices.", "aliases": ["spoofers", "spoofer"] },
+        "packages": [
+          { "name": "Weekly",  "price": "$75",  "details": "7 days of access. All features and full support." },
+          { "name": "Monthly", "price": "$180", "details": "30 days of access. All features and full support." }
+        ]
+      }
+    ],
+    "package_difference": "Packages differ only in duration. Features and support are the same.",
+    "payment_methods": ["Crypto", "Bank transfer (Havale / EFT)"],
+    "support_hours": "Every day, 10:00–23:00 (UTC+3)",
+    "refund_policy": "Licenses are digital and delivered right after payment, so all sales are final once your key has been delivered.\n\nIf the product does not work on your system and our support team cannot fix it, open a ticket: we review refund or time-extension requests case by case.",
+    "how_to_buy": [
+      "Open a ticket in {ch_open_a_ticket} and choose **Purchase**.",
+      "Tell us which package you want and how you'll pay. Paying by bank transfer? Fill in your **full name** in the ticket form so we can match your payment.",
+      "A staff member sends you the payment details **inside your ticket**.",
+      "Once your payment is confirmed you receive the {role_customer} role and access to {ch_downloads}."
+    ]
+  },
+
+  "roles": {
+    "founder":  { "name": "👑 Founder",  "color": "#F1C40F", "hoist": true },
+    "staff":    { "name": "🛠 Staff",    "color": "#E67E22", "hoist": true },
+    "customer": { "name": "💎 Customer", "color": "#3498DB", "hoist": true },
+    "member":   { "name": "✅ Member",   "color": "#2ECC71", "hoist": false }
+  },
+
+  "categories": {
+    "_aliases": "Existing categories/channels whose name (ignoring emoji and symbols) matches an alias are adopted and renamed instead of duplicated. A trailing * means 'starts with'.",
+    "information": { "name": "📌 INFORMATION",  "aliases": ["information"] },
+    "store":       { "name": "🛒 STORE",        "aliases": ["store"] },
+    "support":     { "name": "🎫 SUPPORT",      "aliases": ["support"] },
+    "community":   { "name": "💬 COMMUNITY",    "aliases": ["community"] },
+    "customers":   { "name": "💎 CUSTOMERS",    "aliases": ["customers"] },
+    "staff":       { "name": "🛠 STAFF",        "aliases": ["staff", "aminoglu moderasyon", "moderasyon*"] },
+    "tickets":     { "name": "📂 OPEN TICKETS", "aliases": ["open tickets", "tickets"] }
+  },
+
+  "channels": {
+    "rules":         { "name": "📜・rules",         "topic": "Server rules. Accept them to unlock the server.", "aliases": ["rules", "verified-members"] },
+    "welcome":       { "name": "👋・welcome",       "topic": "Start here.", "aliases": ["welcome", "newcomers"] },
+    "announcements": { "name": "📢・announcements", "topic": "Official {product} announcements.", "aliases": ["announcements", "general-announc*"] },
+    "updates":       { "name": "🆕・updates",       "topic": "Changelogs and new versions.", "aliases": ["updates", "cheat-updates"] },
+    "reviews":       { "name": "⭐・reviews",       "topic": "Customer reviews.", "aliases": ["reviews"] },
+    "open_a_ticket": { "name": "🎫・open-a-ticket", "topic": "Buy, get support or ask a question privately.", "aliases": ["open-a-ticket", "open-ticket"] },
+    "faq":           { "name": "❓・faq",           "topic": "Frequently asked questions.", "aliases": ["faq"] },
+    "general":       { "name": "💬・general",       "topic": "General chat.", "aliases": ["general", "general-chat"] },
+    "suggestions":   { "name": "💡・suggestions",   "topic": "Customer ideas and feature requests.", "aliases": ["suggestions"] },
+    "bug_reports":   { "name": "🐛・bug-reports",   "topic": "Report bugs using the template.", "aliases": ["bug-reports"] },
+    "downloads":     { "name": "📥・downloads",     "topic": "Latest builds and setup instructions.", "aliases": ["downloads"] },
+    "customer_chat": { "name": "💎・customer-chat", "topic": "Chat for customers.", "aliases": ["customer-chat"] },
+    "ticket_logs":   { "name": "🗒・ticket-logs",   "topic": "Closed ticket transcripts.", "aliases": ["ticket-logs*"] },
+    "staff_chat":    { "name": "🛠・staff-chat",    "topic": "Staff only.", "aliases": ["staff-chat"] }
+  },
+
+  "tickets": {
+    "categories": [
+      { "key": "purchase", "label": "Purchase",          "emoji": "🛒", "style": "success",   "description": "Buy a package (crypto or bank transfer) or ask about prices.",
+        "extra_fields": [
+          { "key": "full_name", "label": "Full name (bank transfer only)", "placeholder": "Name Surname, as it appears on the bank transfer", "required": false, "max_length": 80 }
+        ] },
+      { "key": "support",  "label": "Technical Support", "emoji": "🛠️", "style": "primary",   "description": "Installation problems, errors or bugs." },
+      { "key": "license",  "label": "License & Account", "emoji": "🔑", "style": "secondary", "description": "Your license key, account or access." },
+      { "key": "other",    "label": "Other",             "emoji": "❓", "style": "secondary", "description": "Anything else." }
+    ],
+    "modal_title": "Ticket: {label}",
+    "subject_label": "Subject",
+    "subject_placeholder": "Short summary of your request",
+    "details_label": "Details",
+    "details_placeholder": "Describe what you need. Never share passwords here.",
+    "close_delay_seconds": 5,
+    "cooldown_seconds": 300
+  },
+
+  "telegram": {
+    "_readme": "Needs TELEGRAM_BOT_TOKEN in .env. Sent to you (the owner) when a ticket opens. HTML allowed: <b>, <i>, <a>.",
+    "enabled": true,
+    "ticket_opened": "🎫 <b>Yeni ticket #{number}</b> · {category}\n👤 {user} (<code>{user_id}</code>)\n📝 <b>Konu:</b> {subject}\n{extra}\n{details}\n\n🔗 <a href=\"{link}\">Ticket'a git</a>",
+    "ticket_closed": "🔒 <b>Ticket #{number} kapandı</b> · {category}\n👤 {user} (<code>{user_id}</code>)\n📝 <b>Konu:</b> {subject}\n✋ <b>Kapatan:</b> {closed_by}\n🙋 <b>Üstlenen:</b> {claimed_by}\n💬 <b>Sebep:</b> {reason}\n🧾 {messages} mesaj · ⏱ {duration} açık kaldı\n\nKonuşma dökümü ekte.",
+    "none": "-"
+  },
+
+  "announce": {
+    "modal_title": "New announcement",
+    "title_label": "Title",
+    "body_label": "Text",
+    "image_label": "Image URL (optional)"
+  },
+
+  "messages": {
+    "rules": {
+      "title": "📜 Server Rules",
+      "intro": "Welcome to **{product}**! Read the rules below, then press the button to unlock the rest of the server.",
+      "rules": [
+        "Be respectful. No harassment, hate speech, threats or personal attacks.",
+        "No spam, flooding or mass mentions.",
+        "No advertising or self-promotion, in channels or in DMs.",
+        "No NSFW, illegal or harmful content.",
+        "Do not share, resell or leak licenses, accounts or paid files.",
+        "Keep channels on topic. Use {ch_open_a_ticket} for purchases and support.",
+        "Use English in public channels.",
+        "Follow Discord's Terms of Service and Community Guidelines.",
+        "Staff decisions are final. If you disagree, open a ticket."
+      ],
+      "warning": "⚠️ **Staff will NEVER ask you for payment or passwords in DMs.** Purchases happen only inside a ticket on this server. Report anyone who DMs you pretending to be staff.",
+      "button_label": "✅ I accept the rules"
+    },
+
+    "welcome_guide": {
+      "title": "👋 Welcome to {product}",
+      "description": "{tagline}\n\nGet started in four steps:",
+      "fields": [
+        { "name": "1️⃣ Read the rules", "value": "Read {ch_rules} and press **I accept the rules** to unlock the server." },
+        { "name": "2️⃣ Check the prices", "value": "Packages and payment methods are in {ch_pricing}." },
+        { "name": "3️⃣ Buy or ask", "value": "Open a private ticket in {ch_open_a_ticket}. Common questions are answered in {ch_faq}." },
+        { "name": "4️⃣ Get access", "value": "After your payment is confirmed you get the {role_customer} role and access to {ch_downloads}." },
+        { "name": "🕒 Support hours", "value": "{support_hours}" }
+      ],
+      "footer": "Staff will never ask for payment or passwords in DMs."
+    },
+
+    "launch": {
+      "title": "🚀 {product} is live!",
+      "description": "{tagline}\n\nWe're open. Here's where to go:\n• Packages and prices: {ch_pricing}\n• Buy or get help: {ch_open_a_ticket}\n• Questions: {ch_faq}\n• New versions: {ch_updates}",
+      "content": ""
+    },
+
+    "pricing": {
+      "title": "💰 {product_name}: Pricing",
+      "description": "{product_description}\n\n{package_difference}",
+      "package_title": "{name}: {price}",
+      "package_description": "{details}",
+      "payment_title": "💳 Payment methods",
+      "how_to_buy_title": "🛒 How to buy",
+      "support_hours_title": "🕒 Support hours",
+      "refund_title": "↩️ Refund policy",
+      "purchase_button": "Buy now",
+      "website_button": "Website",
+      "ticket_button": "Open a ticket"
+    },
+
+    "faq": {
+      "title": "❓ Frequently Asked Questions",
+      "fields": [
+        { "name": "How do I buy {product}?", "value": "Open a ticket in {ch_open_a_ticket} and choose **Purchase**. Prices are in {ch_pricing}." },
+        { "name": "Which payment methods do you accept?", "value": "{payment_methods}" },
+        { "name": "Can I pay by bank transfer (Havale / EFT)?", "value": "Yes. Open a **Purchase** ticket and fill in your full name. Staff will send you the bank details inside your ticket. The sender name on the transfer must match the name you entered." },
+        { "name": "What's the difference between the packages?", "value": "{package_difference}" },
+        { "name": "When do I get access after paying?", "value": "As soon as staff confirm your payment you get the {role_customer} role and access to {ch_downloads}." },
+        { "name": "When is support available?", "value": "{support_hours}" },
+        { "name": "Can I get a refund?", "value": "See the refund policy in {ch_pricing}." },
+        { "name": "Someone DMed me saying they are staff. Is it real?", "value": "Staff will **never** ask for payment or passwords in DMs. Only trust messages inside your ticket, and report the user." }
+      ]
+    },
+
+    "ticket_panel": {
+      "title": "🎫 Support & Purchases",
+      "description": "Pick a category below to open a private ticket. Only you and our staff can see it.\n\n**Support hours:** {support_hours}",
+      "warning_title": "⚠️ Stay safe",
+      "warning": "Staff will **never** ask for payment or passwords in DMs. Payment details are only shared inside your ticket."
+    },
+
+    "suggestions": {
+      "title": "💡 Suggestions",
+      "description": "Have an idea for {product}? Post it here with this template:\n```\nTitle:\nWhat should change:\nWhy it would help:\n```\nOne suggestion per message. React with 👍 or 👎 to vote."
+    },
+
+    "bug_reports": {
+      "title": "🐛 Bug reports",
+      "description": "Found a bug? Post it here with this template:\n```\nVersion:\nOperating system:\nSteps to reproduce:\nWhat you expected:\nWhat happened:\n```\nAdd screenshots or logs if you can. For account or payment problems, open a ticket in {ch_open_a_ticket} instead."
+    },
+
+    "downloads": {
+      "title": "📥 Downloads",
+      "description": "Thanks for being a {product} customer! 💎\n\nStaff post the latest version and setup instructions in this channel. Changelogs go to {ch_updates}.\n\nTrouble installing? Open a **Technical Support** ticket in {ch_open_a_ticket}.\n\n🔒 Do not share download files or your license with anyone."
+    },
+
+    "staff_guide": {
+      "title": "🛠 Staff command guide",
+      "description": "Every command replies privately, so only you see errors.",
+      "fields": [
+        { "name": "/announce", "value": "Post an embed in {ch_announcements} or {ch_updates}. Pick the channel and ping (none, @here, @everyone), then fill in title, text and an optional image URL." },
+        { "name": "/add-customer `user`", "value": "Gives {role_customer} (and {role_member}) and sends the user a welcome DM. Use it after a payment is confirmed." },
+        { "name": "/remove-customer `user`", "value": "Removes the {role_customer} role." },
+        { "name": "/ticket-add `user` · /ticket-remove `user`", "value": "Add or remove someone in the current ticket." },
+        { "name": "/ticket-close `[reason]`", "value": "Closes the current ticket. The transcript goes to {ch_ticket_logs} and to the ticket owner by DM." },
+        { "name": "Ticket buttons", "value": "**Claim**: take the ticket (staff only).\n**Close**: close it after a confirmation (owner or staff)." },
+        { "name": "/setup `[refresh_messages]`", "value": "Owner and admins only. Re-applies roles, channels and permissions. Use `refresh_messages: True` after editing config.json to re-send all panels." },
+        { "name": "⚠️ Payments", "value": "Share payment details only inside tickets. Never ask anyone for a password." }
+      ]
+    },
+
+    "member_join": {
+      "title": "👋 Welcome, {member_name}!",
+      "description": "Hey {member}, welcome to **{product}**! You are member **#{member_count}**.\n\nRead {ch_rules} and press **I accept the rules** to unlock the server."
+    },
+
+    "customer_welcome_dm": {
+      "title": "💎 Welcome to {product}, {member_name}!",
+      "description": "Your purchase is confirmed and you now have the **Customer** role in **{guild}**.",
+      "fields": [
+        { "name": "📥 Downloads", "value": "{ch_downloads}" },
+        { "name": "📢 Updates", "value": "{ch_updates}" },
+        { "name": "💬 Customer chat", "value": "{ch_customer_chat}" },
+        { "name": "🎫 Need help?", "value": "Open a ticket in {ch_open_a_ticket}." }
+      ],
+      "footer": "Staff will never ask for payment or passwords in DMs."
+    },
+
+    "ticket_opened": {
+      "title": "{emoji} Ticket #{number}: {category}",
+      "description": "Thanks for reaching out, {user}! A staff member will reply as soon as possible.\n**Support hours:** {support_hours}",
+      "subject_name": "📝 Subject",
+      "details_name": "📄 Details",
+      "footer": "Staff will never ask for payment or passwords in DMs."
+    },
+
+    "ticket_closed": {
+      "title": "🗒️ Ticket #{number} closed",
+      "owner": "Owner",
+      "category": "Category",
+      "subject": "Subject",
+      "opened": "Opened",
+      "closed_by": "Closed by",
+      "claimed_by": "Claimed by",
+      "messages": "Messages",
+      "reason": "Reason",
+      "unclaimed": "Unclaimed"
+    }
+  },
+
+  "strings": {
+    "verify_done": "✅ Welcome! You now have access to the server.",
+    "verify_already": "You have already accepted the rules.",
+    "ticket_already_open": "You already have an open ticket: {channel}",
+    "button_expired": "⌛ This button has expired. Press **Close** in the ticket again to get a new one.",
+    "ticket_cooldown": "⏳ Please wait {seconds} seconds before opening another ticket.",
+    "ticket_created": "✅ Your ticket has been created: {channel}",
+    "ticket_category_gone": "This ticket category no longer exists. Please use the latest panel.",
+    "ticket_claim_button": "Claim",
+    "ticket_close_button": "Close",
+    "ticket_claimed": "🙋 {staff} has claimed this ticket and will help you.",
+    "ticket_already_claimed": "This ticket is already claimed by {staff}.",
+    "ticket_close_confirm": "Are you sure you want to close this ticket?",
+    "ticket_close_yes": "Yes, close it",
+    "ticket_close_cancel": "Cancel",
+    "ticket_close_cancelled": "Cancelled.",
+    "ticket_closing": "🔒 This ticket will be deleted in {seconds} seconds. A transcript has been saved.",
+    "ticket_not_a_ticket": "This only works inside a ticket channel.",
+    "ticket_user_added": "✅ {user} has been added to this ticket.",
+    "ticket_user_removed": "✅ {user} has been removed from this ticket.",
+    "ticket_cannot_remove_owner": "You can't remove the ticket owner.",
+    "ticket_dm_note": "Here is the transcript of your ticket in **{guild}**.",
+    "staff_only": "⛔ Only staff can use this.",
+    "owner_or_staff_only": "⛔ Only the ticket owner or staff can close this ticket.",
+    "admin_only": "⛔ Only the server owner or administrators can run setup.",
+    "not_set_up": "⚠️ The server isn't set up yet. The owner needs to run /setup.",
+    "error_forbidden": "⚠️ I don't have permission to do that. The server owner needs to move my role to the **top** of the role list (Server Settings → Roles).",
+    "error_generic": "⚠️ Something went wrong: {error}",
+    "customer_added": "✅ {user} is now a customer and got a welcome DM.",
+    "customer_added_dm_failed": "✅ {user} is now a customer. (I couldn't DM them: their DMs are closed.)",
+    "customer_removed": "✅ Removed the customer role from {user}.",
+    "customer_not_customer": "{user} doesn't have the customer role.",
+    "announce_sent": "✅ Announcement posted in {channel}.",
+    "announce_bad_image": "⚠️ The image URL must start with http:// or https://.",
+    "setup_done": "✅ Setup finished.\n{summary}",
+    "setup_todo": "config.json still has fields that need to be filled in:\n{fields}"
+  }
+}
