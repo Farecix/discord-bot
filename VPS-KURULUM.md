@@ -164,6 +164,14 @@ Telegram hesap oturumları güvenlik nedeniyle taşınmadı. Hesapları yeniden 
 
 Hesaplar sunucuya bağlanınca, aynı hesapların bilgisayardaki oturumu kapatılmalı. Yoksa iki yerden aynı anda yazarlar.
 
+### Paylaşım sekmesi
+Paneldeki **Paylaşım** sekmesinden fotoğraf ve açıklama paylaşılır. İsteğe bağlı bir link butonu da eklenebilir.
+- **Kim gönderir:** sohbet hesapları değil, resmi bot **Fendi Agent**.
+- **Nereye gider:** seçilen gruplara ve kanallara, istenirse botu özelden başlatan üyelere.
+- **Gerekli ayarlar:** `telegram-sohbet/.env` içinde `ANNOUNCE_BOT_TOKEN` (Fendi botunun token'ı) ve `ANNOUNCE_TEST_CHAT` (test için yönetici ID'leri) dolu olmalı.
+- **Üye listesi:** Fendi botunun veritabanından okunur. İki proje `~/botlar` altında yan yana durduğu için ek ayar gerekmez.
+- **Kanal yetkisi:** kanala paylaşım için botun o kanalda **"Mesaj gönder" yetkili yönetici** olması gerekir.
+
 ---
 
 ## Günlük kullanım
@@ -199,3 +207,5 @@ Bu dosya Telegram oturumlarını da içerir. Güvenli bir yerde sakla.
 | Discord: `Bot zaten çalışıyor` | İkinci bir kopya açık: `ps aux \| grep bot.py` |
 | Sohbet: hesaplar yazmıyor | Panel → Durum → canlı akış. Hesap girişleri tamam mı, bot başlatıldı mı, deneme modu kapalı mı? |
 | Sohbet paneli açılmıyor | SSH tünel penceresi açık mı? `systemctl status tg-sohbet` |
+| Paylaşım: kanal "Mesaj gönder yetkisi yok" diyor | Kanal → Yöneticiler → Fendi Agent → "Mesaj gönder" yetkisini aç, sonra panelde "Yeniden kontrol". |
+| Paylaşım: "veritabanı bulunamadı" | Fendi botu `~/botlar/fendi-bot` altında değil. `.env`'de `FENDI_DB` ile tam yolu yaz. |
